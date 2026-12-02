@@ -47,7 +47,7 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.Configuration" Version="11.0.920" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.903" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.905" />
         <PackageReference Include="Azure.Communication.Sms" Version="1.0.2" />
     </ItemGroup>
 </Project>
