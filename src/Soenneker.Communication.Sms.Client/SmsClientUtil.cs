@@ -21,7 +21,8 @@ public sealed class SmsClientUtil: ISmsClientUtil
     {
         _logger = logger;
         _configuration = configuration;
-        _client = new AsyncSingleton<SmsClient>(CreateClient);
+        _client = new AsyncSingleton<SmsClient>(this,
+            static (state, _) => new ValueTask<SmsClient>(((SmsClientUtil)state).CreateClient()));
     }
 
     private SmsClient CreateClient()
